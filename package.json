@@ -1,0 +1,17 @@
+{
+  "name": "x-collapse-extension",
+  "version": "1.0.0",
+  "description": "给 x.com 的长帖子添加收起按钮的 Chrome 扩展。",
+  "main": "content.js",
+  "scripts": {
+    "build": "./build.sh",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "crx": "^5.0.1"
+  }
+}

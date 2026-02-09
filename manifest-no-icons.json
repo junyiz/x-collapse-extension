@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "X Collapse Button",
+  "version": "1.0",
+  "description": "Add a collapse button to long posts on x.com after clicking 'show more'",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://x.com/*", "*://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
